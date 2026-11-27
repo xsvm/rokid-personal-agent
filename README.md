@@ -28,3 +28,9 @@ phone/     Android 中继 App
 glasses/   眼镜端 App
 docs/      公开文档
 ```
+
+## 许可证
+
+本项目使用 [Apache License 2.0](LICENSE)。
+
+第三方组件（例如 Codeg）有各自的许可证。Claude Code、Codex 等 Agent 需要用户自行安装，本项目不会分发它们。
